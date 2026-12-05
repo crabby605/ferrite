@@ -33,7 +33,9 @@ A downloaded binary accepts the same two optional address arguments, in Java the
 - [x] Implement Java 1.21.4 loopback development login and known-pack negotiation.
 - [ ] Synchronize Java registries and enter the world.
 - [x] Implement Bedrock RakNet discovery pings.
-- [ ] Implement Bedrock session transport and world entry.
+- [x] Negotiate the initial Bedrock RakNet handshake on loopback.
+- [ ] Implement Bedrock connected sessions and world entry.
+- [ ] Support NetherNet transport for current Bedrock clients.
 - [ ] Connect both editions to shared chunks, player state, and gameplay.
 - [ ] Add world persistence and authenticated multiplayer.
 - [ ] Verify mixed-edition multiplayer with real clients and measure resource usage.
@@ -46,17 +48,3 @@ GitHub Actions checks formatting, runs Clippy and tests, and builds archives for
 ## Compatibility reference
 
 PaperMC and Geyser provide a reference setup for testing Java and Bedrock clients against the same server. [PaperMC setup](https://docs.papermc.io/paper/getting-started/) · [Geyser setup](https://geysermc.org/wiki/geyser/setup/)
-
-## Project activity
-
-Development sessions are tracked with [HackAI](https://github.com/crabby605/hackai).
-
-[Download HackAI](https://github.com/crabby605/hackai/releases/latest)
-
-To track work on your checkout, install the HackAI CLI and run these commands from the Ferrite directory.
-
-```sh
-hackai track
-hackai login
-hackai status
-```
